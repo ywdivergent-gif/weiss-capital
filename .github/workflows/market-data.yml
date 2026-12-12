@@ -1,0 +1,32 @@
+name: Keep market data fresh
+
+# Publishes market.json (quotes, earnings week, U.S. economic events) to the
+# market-data branch for the Weiss Capital web app. One long-running job at a
+# time; a new one starts when the previous one finishes.
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['updater/**', '.github/workflows/market-data.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: market-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node updater/update.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

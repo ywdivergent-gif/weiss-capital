@@ -1,0 +1,6 @@
+{
+  "note": "Tickers the Weiss Capital web app can show prices for. Tickers only: no quantities, accounts or balances. Edit this list to add or remove one; the job picks up the change on its next start.",
+  "symbols": ["ES.F", "QQQ", "SPY", "BTCUSD", "EURUSD", "USDILS", "CL.F", "GC.F",
+              "ADBE", "AMZN", "GOOGL", "META", "NVDA", "PLTR", "TQQQ", "TSLA", "VST",
+              "ADBG", "CRMG", "METU", "MSFU", "NOW", "NVDL", "MSFT"]
+}
