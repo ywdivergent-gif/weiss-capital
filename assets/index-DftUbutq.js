@@ -1,1 +1,0 @@
-import{t as e}from"./preload-helper-BBm8Qf_M.js";window.location.protocol===`file:`&&!window.location.pathname.includes(`/dist/`)?window.location.replace(new URL(`./dist/index.html`,window.location.href)):e(()=>import(`./boot-_PrvQOcB.js`),[],import.meta.url);

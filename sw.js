@@ -2,7 +2,7 @@
 // files and the version below are filled in by vite.web.config.js.
 // It stores only the app's own files. Your records are not kept here (they are
 // in the device's app storage) and requests to other sites are left alone.
-const BUILD = {"version":"202612122223","assets":["assets/index-DftUbutq.js","assets/SyncPanel-DqDdNBnf.js","assets/boot-_PrvQOcB.js","assets/chunk-DseTPa7n.js","assets/exceljs.min-BjLJBnaz.js","assets/jsx-runtime-DoX_j2ns.js","assets/main-MGr_iyM3.js","assets/marketFeed-CVV7_4Rc.js","assets/platform-DvGu6zSU.js","assets/preload-helper-BBm8Qf_M.js","assets/sync-BEGTv1jD.js","assets/vault-C3W5byV6.js","assets/weiss-capital-mark-U2yMRf5C.png","apple-touch-icon.png","favicon.svg","icon.png","icons.svg","manifest.webmanifest","pwa-192.png","pwa-512.png","pwa-maskable-512.png","weiss-capital-logo.png"]};
+const BUILD = {"version":"202612131756","assets":["assets/index-DTPZXLGl.js","assets/SyncPanel-ClSe14F2.js","assets/boot-D8mpPh-I.js","assets/chunk-DseTPa7n.js","assets/exceljs.min-BjLJBnaz.js","assets/jsx-runtime-DoX_j2ns.js","assets/main-DhZ2KJ4i.js","assets/marketFeed-CVV7_4Rc.js","assets/platform-mFhUS3Ht.js","assets/preload-helper-BBm8Qf_M.js","assets/sync-YdQ7vHe2.js","assets/vault-C3W5byV6.js","assets/weiss-capital-mark-U2yMRf5C.png","apple-touch-icon.png","favicon.svg","icon.png","icons.svg","manifest.webmanifest","pwa-192.png","pwa-512.png","pwa-maskable-512.png","weiss-capital-logo.png"]};
 const CACHE = `weiss-capital-${BUILD.version}`;
 const SHELL = ['./', './index.html', ...BUILD.assets.map((file) => `./${file}`)];
 
